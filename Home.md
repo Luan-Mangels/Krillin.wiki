@@ -1,4 +1,4 @@
-Welcome to the Krillin wiki!
+## Welcome to the Krillin wiki!
 
 # Group Members:
 
