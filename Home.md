@@ -9,10 +9,23 @@
 
 # Table of contents
 
-* Stakeholder Register
-* 3 Personas
-* Persona Testing
-* 1st Group Meeting
-* 1st Progress Report
-* Image versions of tasks used for Progress Report
+* 1. Stakeholder Register
+* 2. 3 Personas
+* 3. Persona Testing
+
+* 4. Gantt Chart
+* 5. Resource requirements
+
+* 6. Risk Management Template
+* 7. User Acceptance Testing
+
+
+Meeting Reports
+1
+2
+3
+Progress Reports
+1
+2
+3
 
