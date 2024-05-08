@@ -9,7 +9,7 @@
 
 # Table of contents
 
-* 1. Stakeholder Register
+1. Stakeholder Register
 * 2. 3 Personas
 * 3. Persona Testing
 
